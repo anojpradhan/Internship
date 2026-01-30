@@ -84,8 +84,8 @@ const Table = () => {
 
   return (
     <Card
-      title="Hello Title"
-      subTitle="Hello subtitle"
+      title="Internship Project"
+      subTitle="Done by anojpradhan "
       style={{ margin: "2rem" }}
     >
       <div style={{ marginBottom: "1rem", display: "flex", gap: "0.5rem" }}>
